@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Dados (Dados grandes não devem ir para o Git)
+*.csv
+*.xlsx
+
+# Configurações de IDE (VS Code ou PyCharm)
+.vscode/
+.idea/
